@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block title %}Edit Student{% endblock %}
+
+{% block content %}
+
+<div class="card">
+
+<div class="card-header bg-warning">
+
+<h3>Edit Student</h3>
+
+</div>
+
+<div class="card-body">
+
+<form method="POST">
+
+{% csrf_token %}
+
+{{ form.as_p }}
+
+<button class="btn btn-warning">
+Update Student
+</button>
+
+<a href="{% url 'student_list' %}" class="btn btn-secondary">
+Back
+</a>
+
+</form>
+
+</div>
+
+</div>
+
+{% endblock %}
